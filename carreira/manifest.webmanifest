@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Weyne: The Road to Greatness",
+  "short_name": "Weyne Carreira",
+  "description": "Simulador de carreira de futebol: o Weyne, dezasseis anos, sem clube em Portugal, a construir o caminho até ao topo.",
+  "lang": "pt-PT",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0E211A",
+  "theme_color": "#14382A",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
