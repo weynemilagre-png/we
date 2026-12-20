@@ -1,9 +1,9 @@
 /* Rotina 2026/27: funciona sem internet.
    A página vem sempre da rede quando há ligação (3 s no máximo) e fica guardada para quando não há.
    Ícones e fontes vêm da cache: se mudarem, sobe a VERSION.
-   football-iq/ é outra app com o seu próprio service worker: este não lhe toca. */
+   football-iq/ e carreira/ são outras apps, cada uma com o seu service worker: este não lhes toca. */
 const VERSION = 'rotina-v3';
-const OUTRAS = [new URL('football-iq/', self.location).pathname];
+const OUTRAS = ['football-iq/', 'carreira/'].map(p => new URL(p, self.location).pathname);
 const CORE = [
   './',
   'manifest.webmanifest',

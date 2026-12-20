@@ -59,12 +59,24 @@ Outra app no mesmo site, em `football-iq/`: aprender a ler o jogo com dados dos 
 - O original está no claude.ai. Fora do Claude, "Perguntar" responde sozinho a termos, notas e resultados, e as avaliações ficam guardadas no telemóvel.
 - **Dados:** StatsBomb Open Data, para uso não comercial e com atribuição (está em Perfil → Como funciona). A área "Agora" (Premier League e Liga dos Campeões, da Sportradar) não está aqui: esses dados não podem ser publicados abertamente. Não acrescentes `data/live.json`.
 - **Actualizar:** substitui `football-iq/index.html` e os ficheiros em `football-iq/data/` pelos novos. Mantém o bloco de fontes locais, o manifesto e o registo do `sw.js` no `<head>` e no fim do `<body>`. Os jogos novos entram sozinhos na cache porque a lista sai de `data/index.json`.
-- O `sw.js` do Project Weyne não toca em `football-iq/` e só apaga caches `rotina-*`. Se acrescentares outra app ao site, junta a pasta dela a `OUTRAS` nesse ficheiro.
+- O `sw.js` do Project Weyne não toca em `football-iq/` nem em `carreira/` e só apaga caches `rotina-*`. Se acrescentares outra app ao site, junta a pasta dela a `OUTRAS` nesse ficheiro.
+
+## Weyne: The Road to Greatness (modo carreira)
+
+Terceira app no mesmo site, em `carreira/`: o simulador de carreira de futebol. Quem joga é o Weyne, dezasseis anos, sem clube em Portugal, a partir de 20 de Dezembro de 2026: treino semanal, captações, jogos interactivos, escola, dinheiro, agentes, transferências, selecção de Moçambique e prémios. Instala-se como o Project Weyne e, depois da primeira abertura, funciona sem internet.
+
+**Link:** https://weynemilagre-png.github.io/we/carreira/
+
+- **A carreira fica gravada no telemóvel** (`localStorage`), separada das outras apps. Para passar para outro aparelho: **Opções e gravação → código da carreira**, copiar e colar no outro.
+- **Fora do Claude** não há duas coisas do original: «Responder por palavras tuas» (a personagem reage com o Claude) e a gravação na conta do claude.ai. As respostas previstas e o resto do jogo funcionam iguais.
+- O original está no claude.ai. **Actualizar:** substitui `carreira/index.html` e `carreira/js/` pelos novos, mantém no `<head>` o bloco de fontes locais e as linhas do manifesto e dos ícones, e no fim do `<body>` o registo do `sw.js`. Depois **sobe a `VERSION` em `carreira/sw.js`**: sem isso o telemóvel continua com a versão antiga. Se acrescentares ficheiros em `js/`, junta-os à lista `SHELL` do mesmo `sw.js`.
+- Fontes Sofia Sans e Sofia Sans Extra Condensed, licença SIL OFL 1.1 (`carreira/fonts/OFL.txt`).
 
 ## Ficheiros
 
 | Ficheiro | O que é |
 | --- | --- |
+| `carreira/` | O simulador Weyne: The Road to Greatness (página, scripts, `sw.js` próprio, ícones e fontes) |
 | `football-iq/` | A app FOOTBALL IQ (página, dados, `sw.js` próprio, ícones e fontes) |
 | `index.html` | A app |
 | `manifest.webmanifest` | Nome, ícone e cores da app instalada |
